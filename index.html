@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💕 For Ice 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg"></div>
+
+  <!-- Main Question Card -->
+  <div class="container" id="questionSection">
+    <div class="card">
+      <div class="emoji-top">💕</div>
+      <h1 class="title">Will you be my Valentine?</h1>
+      <p class="subtitle">— Ice, this is for you —</p>
+      <div class="gif-container">
+        <img src="dog-love.gif" alt="Love" class="love-gif">
+      </div>
+      <div class="buttons" id="buttonsContainer">
+        <button class="btn btn-yes" id="btnYes" onclick="handleYes()">
+          Yes! 💖
+        </button>
+        <button class="btn btn-no" id="btnNo" onclick="handleNo()">
+          No 😢
+        </button>
+      </div>
+      <p class="hint" id="hint"></p>
+    </div>
+  </div>
+
+  <!-- Celebration Section -->
+  <div class="container hidden" id="celebrationSection">
+    <div class="celebration-card">
+      <div class="celebration-emoji">🎉💕🥳</div>
+      <h1 class="celebration-title">Yay! I knew it! 💖</h1>
+      <p class="celebration-subtitle">You just made me the happiest person in the world, Ice!</p>
+      
+      <div class="dinner-card">
+        <h2 class="dinner-title">Our Valentine's Dinner 🌹</h2>
+        <div class="dinner-details">
+          <div class="detail-item">
+            <span class="detail-icon">📍</span>
+            <div class="detail-text">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Your favorite restaurant</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">📅</span>
+            <div class="detail-text">
+              <span class="detail-label">Date</span>
+              <span class="detail-value">February 14, 2026</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">🕖</span>
+            <div class="detail-text">
+              <span class="detail-label">Time</span>
+              <span class="detail-value">7:00 PM</span>
+            </div>
+          </div>
+          <div class="detail-item">
+            <span class="detail-icon">👗</span>
+            <div class="detail-text">
+              <span class="detail-label">Dress Code</span>
+              <span class="detail-value">Wear something pretty ✨</span>
+            </div>
+          </div>
+        </div>
+        <p class="love-note">I can't wait to see you, Ice 💕<br>— With all my love —</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
